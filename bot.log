@@ -1179,3 +1179,6 @@
 [2026-12-01 03:01:03] Strategia ETH-EUR: prezzo 1521.57, media9 1523.44 sopra media21 1519.17 (distanza 0.28%)
 [2026-12-01 03:01:03] Strategia BTC-EUR: prezzo 54478.99, media9 54551.04 sopra media21 54360.39 (distanza 0.35%)
 [2026-12-01 03:01:03] Giro completato. Liquidità simulata: 936.53 EUR, posizioni aperte: 2
+[2026-12-01 03:30:51] Strategia ETH-EUR: errore lettura candele (HTTP 502 su https://api.fusion.bitpanda.com/v1/candles/ETH-EUR: {"errors":[{"code":"Bad Gateway","status":502,"field":null,"title":"Market data is currently unavailable, please try again later"}]})
+[2026-12-01 03:30:52] Strategia BTC-EUR: errore lettura candele (HTTP 502 su https://api.fusion.bitpanda.com/v1/candles/BTC-EUR: {"errors":[{"code":"Bad Gateway","status":502,"field":null,"title":"Market data is currently unavailable, please try again later"}]})
+[2026-12-01 03:30:52] Giro completato. Liquidità simulata: 936.53 EUR, posizioni aperte: 2
