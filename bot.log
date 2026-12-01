@@ -1182,3 +1182,6 @@
 [2026-12-01 03:30:51] Strategia ETH-EUR: errore lettura candele (HTTP 502 su https://api.fusion.bitpanda.com/v1/candles/ETH-EUR: {"errors":[{"code":"Bad Gateway","status":502,"field":null,"title":"Market data is currently unavailable, please try again later"}]})
 [2026-12-01 03:30:52] Strategia BTC-EUR: errore lettura candele (HTTP 502 su https://api.fusion.bitpanda.com/v1/candles/BTC-EUR: {"errors":[{"code":"Bad Gateway","status":502,"field":null,"title":"Market data is currently unavailable, please try again later"}]})
 [2026-12-01 03:30:52] Giro completato. Liquidità simulata: 936.53 EUR, posizioni aperte: 2
+[2026-12-01 04:01:03] Strategia ETH-EUR: prezzo 1808.60, media9 1799.51 sopra media21 1796.15 (distanza 0.19%)
+[2026-12-01 04:01:03] Strategia BTC-EUR: prezzo 64459.84, media9 64347.31 sopra media21 64235.76 (distanza 0.17%)
+[2026-12-01 04:01:03] Giro completato. Liquidità simulata: 936.53 EUR, posizioni aperte: 2
