@@ -4,7 +4,7 @@
       "last_block": 26484903
     },
     "0x28a55c4b4f9615fde3cdaddf6cc01fcf2e38a6b0": {
-      "last_block": 26541299
+      "last_block": 26548978
     }
   },
   "seen": [],
@@ -18,9 +18,9 @@
     "date": "2026-12-03",
     "trades": 4
   },
-  "last_check": "2026-12-03T11:01:08",
+  "last_check": "2026-12-03T11:30:54",
   "strategy": {
-    "ETH-EUR": 1796291100,
-    "BTC-EUR": 1796291100
+    "ETH-EUR": 1796292900,
+    "BTC-EUR": 1796292900
   }
 }
