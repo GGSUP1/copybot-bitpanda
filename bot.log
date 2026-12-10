@@ -2715,3 +2715,10 @@
 [2026-12-10 02:01:04] Strategia ETH-EUR: prezzo 1376.07, media9 1382.96 sopra media21 1380.79 (distanza 0.16%)
 [2026-12-10 02:01:04] Strategia BTC-EUR: prezzo 45730.70, media9 46128.38 sopra media21 46054.28 (distanza 0.16%)
 [2026-12-10 02:01:04] Giro completato. Liquidità simulata: 933.75 EUR, posizioni aperte: 2
+[2026-12-10 02:30:49] Strategia ETH-EUR: prezzo 1368.61, media9 1379.55 sotto media21 1380.48 (distanza 0.07%)
+[2026-12-10 02:30:49] Strategia SMA9/21-15m: Sell ETH (medie 9/21 su candele 15m)
+[2026-12-10 02:30:50]   SIM Sell 0.021698 ETH a 1367.4500 -> -0.48 EUR
+[2026-12-10 02:30:50] Strategia BTC-EUR: prezzo 45509.30, media9 45984.12 sotto media21 46020.69 (distanza 0.08%)
+[2026-12-10 02:30:50] Strategia SMA9/21-15m: Sell BTC (medie 9/21 su candele 15m)
+[2026-12-10 02:30:50]   SIM Sell 0.000649 BTC a 45457.6550 -> -0.66 EUR
+[2026-12-10 02:30:50] Giro completato. Liquidità simulata: 992.77 EUR, posizioni aperte: 0
