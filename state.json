@@ -9,23 +9,18 @@
   },
   "seen": [],
   "paper": {
-    "cash": 959.7348366320509,
-    "positions": {
-      "BTC#SMA9/21-15m": {
-        "qty": 0.0006903624368275223,
-        "cost": 30.075
-      }
-    },
-    "realized_pnl": -10.190163367945775
+    "cash": 990.1580307302115,
+    "positions": {},
+    "realized_pnl": -9.841969269785206
   },
   "live_positions": {},
   "day": {
     "date": "2026-12-12",
-    "trades": 3
+    "trades": 4
   },
-  "last_check": "2026-12-12T19:01:10",
+  "last_check": "2026-12-12T19:30:51",
   "strategy": {
-    "ETH-EUR": 1797097500,
-    "BTC-EUR": 1797097500
+    "ETH-EUR": 1797099300,
+    "BTC-EUR": 1797099300
   }
 }
