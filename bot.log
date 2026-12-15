@@ -3603,3 +3603,8 @@
 [2026-12-15 07:01:03] Strategia ETH-EUR: prezzo 1280.28, media9 1281.93 sotto media21 1287.50 (distanza 0.43%)
 [2026-12-15 07:01:03] Strategia BTC-EUR: prezzo 41383.14, media9 41614.64 sotto media21 42026.46 (distanza 0.98%)
 [2026-12-15 07:01:03] Giro completato. Liquidità simulata: 987.15 EUR, posizioni aperte: 0
+[2026-12-15 07:31:08] Arthur Hayes 4: errore lettura dati (The read operation timed out)
+[2026-12-15 07:31:30] 7 Siblings: errore lettura dati (The read operation timed out)
+[2026-12-15 07:31:30] Strategia ETH-EUR: prezzo 1275.01, media9 1280.70 sotto media21 1285.82 (distanza 0.40%)
+[2026-12-15 07:31:31] Strategia BTC-EUR: prezzo 41044.19, media9 41461.87 sotto media21 41897.78 (distanza 1.04%)
+[2026-12-15 07:31:31] Giro completato. Liquidità simulata: 987.15 EUR, posizioni aperte: 0
