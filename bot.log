@@ -3780,3 +3780,8 @@
 [2026-12-16 08:00:47] Strategia SMA9/21-15m: Sell BTC (medie 9/21 su candele 15m)
 [2026-12-16 08:00:48]   SIM Sell 0.000722 BTC a 41280.7250 -> -0.33 EUR
 [2026-12-16 08:00:48] Giro completato. Liquidità simulata: 955.83 EUR, posizioni aperte: 1
+[2026-12-16 08:30:36] Strategia ETH-EUR: prezzo 1295.67, media9 1301.57 sotto media21 1302.63 (distanza 0.08%)
+[2026-12-16 08:30:36] Strategia SMA9/21-15m: Sell ETH (medie 9/21 su candele 15m)
+[2026-12-16 08:30:36]   SIM Sell 0.023073 ETH a 1294.3500 -> -0.29 EUR
+[2026-12-16 08:30:36] Strategia BTC-EUR: prezzo 41127.31, media9 41441.75 sotto media21 41599.24 (distanza 0.38%)
+[2026-12-16 08:30:36] Giro completato. Liquidità simulata: 985.62 EUR, posizioni aperte: 0
