@@ -11,23 +11,18 @@
     "0xdd6810641ca5af8b98d94ef74dc4995b5f8fd20e5c573d345d555604c13f03b0:AAVE:Sell"
   ],
   "paper": {
-    "cash": 957.1622796609896,
-    "positions": {
-      "BTC#SMA9/21-15m": {
-        "qty": 0.0006765851035806688,
-        "cost": 30.075
-      }
-    },
-    "realized_pnl": -12.762720339005373
+    "cash": 986.4685742902345,
+    "positions": {},
+    "realized_pnl": -13.531425709760477
   },
   "live_positions": {},
   "day": {
     "date": "2026-12-20",
-    "trades": 5
+    "trades": 6
   },
-  "last_check": "2026-12-20T16:30:38",
+  "last_check": "2026-12-20T17:00:45",
   "strategy": {
-    "ETH-EUR": 1797779700,
-    "BTC-EUR": 1797779700
+    "ETH-EUR": 1797781500,
+    "BTC-EUR": 1797781500
   }
 }
