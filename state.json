@@ -4,34 +4,30 @@
       "last_block": 26484903
     },
     "0x28a55c4b4f9615fde3cdaddf6cc01fcf2e38a6b0": {
-      "last_block": 26691191
+      "last_block": 26707538
     }
   },
   "seen": [
     "0xdd6810641ca5af8b98d94ef74dc4995b5f8fd20e5c573d345d555604c13f03b0:AAVE:Sell"
   ],
   "paper": {
-    "cash": 918.8345561833032,
+    "cash": 948.6735546337309,
     "positions": {
       "ETH#SMA9/21-15m": {
         "qty": 0.02059675669737872,
         "cost": 30.075
-      },
-      "BTC#SMA9/21-15m": {
-        "qty": 0.0006456999985256516,
-        "cost": 30.075
       }
     },
-    "realized_pnl": -21.015443816690343
+    "realized_pnl": -21.251445366262725
   },
   "live_positions": {},
   "day": {
     "date": "2026-12-25",
-    "trades": 4
+    "trades": 5
   },
-  "last_check": "2026-12-25T14:00:46",
+  "last_check": "2026-12-25T14:30:38",
   "strategy": {
-    "ETH-EUR": 1798202700,
-    "BTC-EUR": 1798202700
+    "ETH-EUR": 1798204500,
+    "BTC-EUR": 1798204500
   }
 }
