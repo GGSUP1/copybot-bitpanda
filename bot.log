@@ -5760,3 +5760,6 @@
 [2026-12-27 08:00:45] Strategia SMA9/21-15m: Buy BTC (medie 9/21 su candele 15m)
 [2026-12-27 08:00:45]   SIM Buy 0.000653 BTC a 45964.6750 (30.00 EUR)
 [2026-12-27 08:00:45] Giro completato. Liquidità simulata: 917.73 EUR, posizioni aperte: 2
+[2026-12-27 08:30:39] Strategia ETH-EUR: prezzo 1481.79, media9 1476.77 sopra media21 1475.14 (distanza 0.11%)
+[2026-12-27 08:30:40] Strategia BTC-EUR: prezzo 46281.07, media9 46082.53 sopra media21 46035.86 (distanza 0.10%)
+[2026-12-27 08:30:40] Giro completato. Liquidità simulata: 917.73 EUR, posizioni aperte: 2
