@@ -5887,3 +5887,10 @@
 [2026-12-27 21:30:39] Strategia SMA9/21-15m: Buy BTC (medie 9/21 su candele 15m)
 [2026-12-27 21:30:39]   Buy BTC saltato: raggiunto il limite di operazioni giornaliere
 [2026-12-27 21:30:39] Giro completato. Liquidità simulata: 978.03 EUR, posizioni aperte: 0
+[2026-12-27 22:00:51] Strategia ETH-EUR: prezzo 1485.22, media9 1499.28 sopra media21 1497.09 (distanza 0.15%)
+[2026-12-27 22:00:51] Strategia SMA9/21-15m: Buy ETH (medie 9/21 su candele 15m)
+[2026-12-27 22:00:52]   Buy ETH saltato: raggiunto il limite di operazioni giornaliere
+[2026-12-27 22:00:52] Strategia BTC-EUR: prezzo 46493.24, media9 46816.11 sopra media21 46766.03 (distanza 0.11%)
+[2026-12-27 22:00:52] Strategia SMA9/21-15m: Buy BTC (medie 9/21 su candele 15m)
+[2026-12-27 22:00:52]   Buy BTC saltato: raggiunto il limite di operazioni giornaliere
+[2026-12-27 22:00:52] Giro completato. Liquidità simulata: 978.03 EUR, posizioni aperte: 0
